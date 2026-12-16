@@ -1,0 +1,8 @@
+sources:
+  - name: Example Product
+    url: https://example.com/product
+    enabled: true
+
+  - name: Another Example Product
+    url: https://example.com/another-product
+    enabled: true

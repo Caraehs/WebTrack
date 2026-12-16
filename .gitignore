@@ -1,0 +1,28 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+
+# Virtual environments
+.venv/
+venv/
+env/
+
+# Personal configuration
+sources.yml
+
+# Generated data
+archive/
+logs/
+
+# Temporary and test files
+test_sources.yml
+*.tmp
+
+# IDE and editor
+.vscode/
+.idea/
+
+# Operating system
+.DS_Store
+Thumbs.db
